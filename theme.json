@@ -1,0 +1,30 @@
+{
+  "id": "zen-sidebery-sine",
+  "homepage": "https://gist.github.com/Erudition/36f5932e0874fc7ddde9fbe5ee15595f",
+  "author": "Adapted for Sine by OpenAI; original by Erudition",
+  "name": "Native Sidebery for Zen",
+  "description": "Embeds Sidebery's sidebar as a native Zen browser chrome panel using Sine's JavaScript injection system.",
+  "version": "1.0.0",
+  "createdAt": "2026-08-24",
+  "updatedAt": "2026-08-24",
+  "readme": "README.md",
+  "scripts": {
+    "index.js": {
+      "name": "Native Sidebery integration",
+      "description": "Replaces Zen's tab toolbar area with an embedded Sidebery browser.",
+      "include": [
+        "chrome://browser/content/browser.xhtml"
+      ]
+    }
+  },
+  "tags": [
+    "javascript",
+    "chrome",
+    "sidebery",
+    "tabs",
+    "zen"
+  ],
+  "fork": [
+    "zen"
+  ]
+}
